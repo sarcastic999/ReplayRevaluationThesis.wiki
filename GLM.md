@@ -2,9 +2,9 @@
 All GLM analyses were done using FSL. Below lists the directories and what they contain.
 # brain_volumes
 Contains volumes for each subject.
-## mni_space
+### mni_space
 Contains run-level brain volume data for each subject that has been registered to MNI space
-## restOnly
+### restOnly
 Contains a concatenated version of all rest periods across all four runs. The volumes are concatenated from run 1 to run 4 in that order. noshift contains the brain data that simply takes the onset and duration of each rest period and concatenates those volumes. 3shifted is when the brain volumes are shifted 3TRs so that the volumes are extracted 3TRs after onset. This is useful for comparing against MVPA data, where the TRs are shifted by 3.
 ## revalRestOnly
 Same as restOnly, except only the revaluation rest periods are concatenated.
