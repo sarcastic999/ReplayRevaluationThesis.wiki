@@ -4,17 +4,17 @@ The best place to start is mvpa/reval_noreval_noise_nonoise_classifier_Rplot.m. 
 # Scenario 1
 Let's say you want to plot Mean Reval Score VS MVPA decoding for S1, training on Localizer 1 with Logistic Regression Penalty 30, and decoding rest period data. Open up reval_noreval_noise_nonoise_classifier_Rplot.m and set the environment variables to the following:
 
-`    %% MODIFY THE ENV BELOW AS NEEDED`
-    `test_aggregation_methods = [5]; % see load_aggregation_methods.m`
-    `test_classifiers = [6]; % see load_classifiers.m`
-    `setenv('SGE_LOCALIZER', LOCALIZER_OPTIONS{1}); % required, choices: 1, 2, 12, 21`
-    `setenv('SGE_ROI', 'FFA_PPA'); % required, choices: FFA_PPA`
-    `setenv('LOC2TRSHIFT', TRSHIFT_OPTIONS{2}) % optional, default:3, choices: 2, 3`
-    `setenv('LOC2TR', TRSELECT_OPTIONS{2}); % optional, default:'3', choices: 2, 3`
-    `setenv('SGE_DATARANGE', DATARANGE_OPTIONS{1}); % required, choices: REST, MINIREST1, MINIREST2, MINIREST3,  ALLPHASE2, PHASE2NOREST,`
-    `setenv('SGE_DATA_PRUNING', DATA_PRUNING_OPTIONS{1}); % optional, default: '', choices: 'REST_TRUNCATE_1', 'REST_TRIM_5', 'REST_TRIM_AND_TRUNCATE'`
-    `setenv('SGE_DATAPATH', '/usr/people/erhee/thesis/mvpa'); % optional`
-    `%% END ENV`
+```    %% MODIFY THE ENV BELOW AS NEEDED```
+    ```test_aggregation_methods = [5]; % see load_aggregation_methods.m```
+    ```test_classifiers = [6]; % see load_classifiers.m```
+    ```setenv('SGE_LOCALIZER', LOCALIZER_OPTIONS{1}); % required, choices: 1, 2, 12, 21```
+    ```setenv('SGE_ROI', 'FFA_PPA'); % required, choices: FFA_PPA```
+    ```setenv('LOC2TRSHIFT', TRSHIFT_OPTIONS{2}) % optional, default:3, choices: 2, 3```
+    ```setenv('LOC2TR', TRSELECT_OPTIONS{2}); % optional, default:'3', choices: 2, 3```
+    ```setenv('SGE_DATARANGE', DATARANGE_OPTIONS{1}); % required, choices: REST, MINIREST1, MINIREST2, MINIREST3,  ALLPHASE2, PHASE2NOREST,```
+    ```setenv('SGE_DATA_PRUNING', DATA_PRUNING_OPTIONS{1}); % optional, default: '', choices: 'REST_TRUNCATE_1', 'REST_TRIM_5', 'REST_TRIM_AND_TRUNCATE'```
+    ```setenv('SGE_DATAPATH', '/usr/people/erhee/thesis/mvpa'); % optional```
+    ```%% END ENV```
 
 
 # Scenario 2
