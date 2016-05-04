@@ -34,15 +34,15 @@ A: In the same folders, go to the directory "downsampled"
 A: You can look at the design.fsf in the feat directory, which has the configurations used to run the analysis for example: 
 `/jukebox/norman/reprev/Eehpyoung/fsl/feat/PPI/runs/rest/spock/1_1cope3_BA10.feat`
 
-
-Below lists relevant directories and what they contain. 
-# evs
+# Q: There are a lot of other folders in `/jukebox/norman/reprev/Eehpyoung/fsl` and I want to know what they mean
+A: Below lists relevant directories and what they contain. 
+## evs
 EV stands for "Explanatory Variables" and hosts all of the 3-column format regressors that FSL takes as input in its stats section. For a detailed explanation on the format of these text files, refer to FSL's guide on 3-column format.
 ### PPI
 Contains EVs for PPI analyses. The filenames A and B are inspired from http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/PPIFAQ to compare reval against noreval conditions rather than baseline.
 ### rest
 Contains EVs for rest periods. Each subject has 6 EVs for rest periods, so you must choose which to use. 4EVs are for each run, and denotes when the rest periods were for those runs. The file names for the runs indicate whether each run was a reval run or a noreval run. The other 2 EVs are for big4d of everything together. There is one EV for revaluation rest periods and one EV for no revaluation rest periods.
-# feat
+## feat
 This directory contains the output from all FEAT analyses using FSL's FEAT tool. This is where you actually see the results from analyses.
 ### PPI
 
@@ -52,11 +52,11 @@ This directory contains GLM run on big4d data for reval > noreval. There are lot
 * newS1+.feat contains the first-level analysis for subject 1 (replace 1 with whichever subject).
 ### runs
 Contains run-level feat for reval>noreval
-# fsf
+## fsf
 This folder contains all the design files that was used to generate all the results in the feat directory.
-# pe_analysis
+## pe_analysis
 PE stands for parameter estimate. These values were extracted using featquery from the feat directory so that the values can be plotted against revaluation scores to see if the parameter estimates are correlated with the reval scores.
-# rois
+## rois
 Contains ROI masks, with subdirectories denoting which analyses used which masks.
-# ts
+## ts
 Stands for Timeseries and hosts timeseries data needed for the physical portion of PPI analyses.
