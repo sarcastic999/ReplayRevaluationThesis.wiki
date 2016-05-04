@@ -3,6 +3,36 @@ All GLM analyses were done using FSL, and the results are all located in the dir
 
 `/jukebox/norman/reprev/Eehpyoung/fsl`
 
+# Q: Where can I find the GLM results for Reval > No Reval?
+A: /jukebox/norman/reprev/Eehpyoung/fsl/feat/big4d_pm/GROUP_LEVEL_ANALYSIS is the group level analysis/cope3.feat
+* cope1:Reval
+* cope2: No Reval
+* cope3:Reval > No Reval
+* cope4: No Reval > Reval
+* cope5: Reval Modulated by Reval Score
+* cope6: No Reval Modulated by Reval Score
+* cope7: cope3 masked be cope5
+* cope8: cope4 masked by cope6
+
+# Q: Where can I find first-level PPI for different seeds for different runs for each subject?
+A: /jukebox/norman/reprev/Eehpyoung/fsl/feat/PPI/runs/rest/spock
+
+# Q: Where can I find the ROI masks and the timeseries that was used to generate those PPI results?
+A:
+ROIs
+* /jukebox/norman/reprev/Eehpyoung/fsl/rois/PPI_rois/custom
+* /jukebox//norman/reprev/Eehpyoung/fsl/rois/PPI_rois/ppi_hipp_cope3
+Timeseries (assuming subject 1 run 1)
+* /jukebox/norman/reprev/Eehpyoung/fsl/ts/newS1/run1
+
+# Q: Okay but those are in MNI space. Where are the subject-space rois?
+A: In the same folders, go to the directory "downsampled"
+
+# Q: It's still not clear to me how you generated these PPI results
+A: You can look at the design.fsf in the feat directory, which has the configurations used to run the analysis for example: 
+`/jukebox/norman/reprev/Eehpyoung/fsl/feat/PPI/runs/rest/spock/1_1cope3_BA10.feat`
+
+
 Below lists relevant directories and what they contain. 
 # evs
 EV stands for "Explanatory Variables" and hosts all of the 3-column format regressors that FSL takes as input in its stats section. For a detailed explanation on the format of these text files, refer to FSL's guide on 3-column format.
@@ -21,9 +51,10 @@ This directory contains GLM run on big4d data for reval > noreval. There are lot
 ### runs
 Contains run-level feat for reval>noreval
 # fsf
-Contains the design files for feat
+This folder contains all the design files that was used to generate all the results in the feat directory.
 # pe_analysis
+PE stands for parameter estimate. These values were extracted using featquery from the feat directory so that the values can be plotted against revaluation scores to see if the parameter estimates are correlated with the reval scores.
 # rois
-# runs_data
-# scripts
+Contains ROI masks, with subdirectories denoting which analyses used which masks.
 # ts
+Stands for Timeseries and hosts timeseries data needed for the physical portion of PPI analyses.
