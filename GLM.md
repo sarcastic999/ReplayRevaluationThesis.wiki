@@ -22,6 +22,8 @@ A:
 ROIs
 * /jukebox/norman/reprev/Eehpyoung/fsl/rois/PPI_rois/custom
 * /jukebox//norman/reprev/Eehpyoung/fsl/rois/PPI_rois/ppi_hipp_cope3
+
+
 Timeseries (assuming subject 1 run 1)
 * /jukebox/norman/reprev/Eehpyoung/fsl/ts/newS1/run1
 
