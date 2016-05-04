@@ -59,3 +59,18 @@ The full set of options are
 ![](https://writelatex.s3.amazonaws.com/fthqwsxnzkkw/uploads/6707/5458440/1.png)
 
 # Summarized Data
+All of the parameter combinations have already been run and the data has been organized into an accessible format in Excel. This document can be downloaded here: [Master Analysis Sheet](https://drive.google.com/file/d/0BywAPa47ScNzOHBodmxJTmxXZXM/view?usp=sharing)
+Once you have found a parameter combination of interest from the master analysis sheet, then you can go to the column called "Graph Identifier." This identifier can be used to find the corresponding graph in the directory /jukebox/norman/reprev/Eehpyoung/figures/mvpa_figures. However, there are MANY graphs in this folder. Doing an 'ls' will take a LONG time. So I recommend copying out only the necessary graph. For instance, if you wanted to find a figure corresponding to the graph identifier [85]_[237]_R, then you can do 
+
+ls /jukebox/norman/reprev/Eehpyoung/figures/mvpa_figures | egrep \\[85\\]_\\[237\\]
+
+which would return 
+
+[85]_[237]_train_ensemble_test_ensemble_method_AdaBoostM1,nTrees_1000_average_S1_evidence_All.fig
+[85]_[237]_train_ensemble_test_ensemble_method_AdaBoostM1,nTrees_1000_average_S1_evidence_Err.fig
+[85]_[237]_train_ensemble_test_ensemble_method_AdaBoostM1,nTrees_1000_average_S1_evidence_N.fig
+[85]_[237]_train_ensemble_test_ensemble_method_AdaBoostM1,nTrees_1000_average_S1_evidence_R.fig
+
+then you can for instance copy out, for instance the mean reval score vs decoding, to your home directory like so
+
+cp /jukebox/norman/reprev/Eehpyoung/figures/mvpa_figures/\[85\]_\[237\]_train_ensemble_test_ensemble_method_AdaBoostM1\,nTrees_1000_average_S1_evidence_R.fig ~
