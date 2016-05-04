@@ -1,5 +1,9 @@
 # Foreword
-All GLM analyses were done using FSL. Below lists relevant directories and what they contain.
+All GLM analyses were done using FSL, and the results are all located in the directory:
+
+`/jukebox/norman/reprev/Eehpyoung/fsl`
+
+Below lists relevant directories and what they contain. 
 # evs
 EV stands for "Explanatory Variables" and hosts all of the 3-column format regressors that FSL takes as input in its stats section. For a detailed explanation on the format of these text files, refer to FSL's guide on 3-column format.
 ### PPI
