@@ -49,7 +49,8 @@ Contains EVs for rest periods. Each subject has 6 EVs for rest periods, so you m
 ## feat
 This directory contains the output from all FEAT analyses using FSL's FEAT tool. This is where you actually see the results from analyses.
 ### PPI
-
+Subject-level PPIs obtained through big4d datasets are located in /jukebox/norman/reprev/Eehpyoung/fsl/feat/PPI
+Run-level PPIs are deeper in the directory /jukebox/norman/reprev/Eehpyoung/fsl/feat/PPI/runs/rest/spock
 ### big4d_pm
 This directory contains GLM run on big4d data for reval > noreval. There are lot's of +'s for directory names, but here is what you need to know
 * GROUP_LEVEL_ANALYSIS contains the group level analysis for all subjects (not including 10 and 24)
