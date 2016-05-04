@@ -16,6 +16,10 @@ A: /jukebox/norman/reprev/Eehpyoung/fsl/feat/big4d_pm/GROUP_LEVEL_ANALYSIS is th
 
 # Q: Where can I find first-level PPI for different seeds for different runs for each subject?
 A: /jukebox/norman/reprev/Eehpyoung/fsl/feat/PPI/runs/rest/spock
+* cope1: psychological = rest period regressor
+* cope2: physical = seed timeseries
+* cope3: PPI = interaction between cope1 and cope2
+* cope4: Negative interaction
 
 # Q: Where can I find the ROI masks and the timeseries that was used to generate those PPI results?
 A:
